@@ -1,0 +1,62 @@
+{
+  "DefaultDelaySec": 2,
+  "StopTimeoutSec": 15,
+  "Build": {
+    "MsbuildPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe",
+    "SolutionPath": "Source\\Source\\all\\all.sln",
+    "Configuration": "NoGameguard",
+    "Platform": "Win32"
+  },
+  "Services": [
+    {
+      "Name": "Database",
+      "Path": "Server\\Resource\\3. Database.exe",
+      "WorkingDir": "Server\\Resource",
+      "Args": "",
+      "AutoStart": true,
+      "DelayAfterStartSec": 25
+    },
+    {
+      "Name": "Account",
+      "Path": "Server\\Program\\1. Account.exe",
+      "WorkingDir": "Server\\Program",
+      "Args": "",
+      "AutoStart": true
+    },
+    {
+      "Name": "Certifier",
+      "Path": "Server\\Program\\2. Certifier.exe",
+      "WorkingDir": "Server\\Program",
+      "Args": "",
+      "AutoStart": true
+    },
+    {
+      "Name": "Core",
+      "Path": "Server\\Program\\4. Core.exe",
+      "WorkingDir": "Server\\Program",
+      "Args": "",
+      "AutoStart": true
+    },
+    {
+      "Name": "Login",
+      "Path": "Server\\Program\\5. Login.exe",
+      "WorkingDir": "Server\\Program",
+      "Args": "",
+      "AutoStart": true
+    },
+    {
+      "Name": "Cache",
+      "Path": "Server\\Program\\6. Cache.exe",
+      "WorkingDir": "Server\\Program",
+      "Args": "",
+      "AutoStart": true
+    },
+    {
+      "Name": "World",
+      "Path": "Server\\Resource\\7. World.exe",
+      "WorkingDir": "Server\\Resource",
+      "Args": "",
+      "AutoStart": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+# Visual Studio / MSBuild
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ncb
+*.aps
+*.ilk
+*.idb
+*.ipch
+*.obj
+*.pch
+*.pdb
+*.exp
+*.lib
+*.tlog
+*.lastbuildstate
+*.cache
+*.plg
+
+# Build outputs
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+Source/Output/
+
+# Runtime artifacts
+build_all.log
+Server/error_*.log
+Server/CQuery-LogFile_*.txt
+Server/Program/*.log
+Server/Program/*.txt
+Server/Resource/*.log
+Server/Resource/*.txt
+Client/Log/
+
+# Published binaries and generated payloads
+Client/**
+!Client/
+!Client/Abrir-Cliente.cmd
+Client/*.exe
+Client/*.dll
+Client/*.pdb
+Client/*.res
+Server/Program/*.exe
+Server/Program/*.dll
+Server/Program/*.pdb
+Server/Resource/*.exe
+Server/Resource/*.dll
+Server/Resource/*.pdb
+Server/ResClient/Flyff.a
+Server/ResClient/*.res
+Database/*.exe
+
+# Database backups and local dumps
+*.bak
+*.trn
+*.mdf
+*.ldf
+backup/**
+backup/sql/
+
+# Misc local folders
+backup/tmp/
+Server/Program/desktop.ini
+Source/Source/.korean_*.json

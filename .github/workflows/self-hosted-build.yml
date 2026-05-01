@@ -1,0 +1,26 @@
+name: self-hosted-build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on:
+      - self-hosted
+      - windows
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Build all.sln
+        shell: pwsh
+        run: >
+          msbuild .\Source\Source\all\all.sln
+          /m
+          /nologo
+          /p:Configuration=NoGameguard
+          /p:Platform=Win32
+          /verbosity:minimal

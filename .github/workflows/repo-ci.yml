@@ -1,0 +1,19 @@
+name: repo-ci
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+jobs:
+  validate-repository:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate repository layout
+        shell: pwsh
+        run: .\scripts\Test-RepositoryLayout.ps1
